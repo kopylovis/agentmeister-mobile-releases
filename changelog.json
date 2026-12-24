@@ -1,0 +1,124 @@
+[
+  {"android": 79, "ios": 34, "date": "2026-12-24", "items": [
+    {"ru": "Теперь в приложении есть список изменений всех сборок: Настройки › Приложение › «Что нового».", "en": "Now the app lists the changes of every build: Settings › Application › What's new."}
+  ]},
+  {"android": 78, "date": "2026-12-24", "items": [
+    {"ru": "Теперь подзадачи собраны по workflow, и видно, сколько агентов уже закончили. Нужен Agentmeister 1.87 на Mac.", "en": "Now subtasks are grouped by workflow and show how many agents are done. Needs Agentmeister 1.87 on the Mac."},
+    {"ru": "Теперь перед закрытием вкладки и сменой строгого режима видно, какие workflow, агенты и команды остановятся.", "en": "Now closing a tab and switching strict mode say which workflows, agents and commands will stop."},
+    {"ru": "Теперь перезапуск и обновление Agentmeister на Mac говорят, в скольких вкладках остановится работа.", "en": "Now restarting or updating Agentmeister on the Mac says in how many tabs work will stop."},
+    {"ru": "Теперь вопросы помещаются на экран с крупным текстом и в горизонтальном положении.", "en": "Now questions fit the screen with large text and in landscape."}
+  ]},
+  {"ios": 33, "date": "2026-12-24", "items": [
+    {"ru": "Теперь подзадачи собраны по workflow, и видно, сколько агентов уже закончили. Нужен Agentmeister 1.87 на Mac.", "en": "Now subtasks are grouped by workflow and show how many agents are done. Needs Agentmeister 1.87 on the Mac."},
+    {"ru": "Теперь перед закрытием вкладки, сменой строгого режима и перезапуском приложения на Mac видно, что остановится.", "en": "Now closing a tab, switching strict mode and restarting the Mac app say what will stop."},
+    {"ru": "Теперь в карточке запроса видно до пяти строк команды. Если она длиннее или ее придержал guard, вместо «Разрешить» стоит «Проверить».", "en": "Now a request card shows up to five lines of a command. One that is longer or held by guard gets Review instead of Allow."},
+    {"ru": "Теперь полоска над вводом говорит, что ответа ждет другая вкладка.", "en": "Now a strip above the input says when another tab is waiting for an answer."},
+    {"ru": "Теперь на вопрос агента можно ответить своими словами.", "en": "Now you can answer an agent's question in your own words."},
+    {"ru": "Теперь в уведомлении есть «Отклонить» и «Проверить», а касание открывает именно этот запрос.", "en": "Now notifications have Deny and Review, and a tap opens that very request."},
+    {"ru": "Теперь файлом, ссылкой или текстом можно поделиться с агентом из любого приложения.", "en": "Now you can share a file, a link or text with an agent from any app."},
+    {"ru": "Теперь есть виджет для экрана «Домой» и экрана блокировки: какие агенты ждут тебя.", "en": "Now there is a widget for the Home and Lock Screen: which agents are waiting for you."},
+    {"ru": "Теперь неотправленный запрос не пропадает, когда выходишь из вкладки.", "en": "Now an unsent prompt survives leaving the tab."},
+    {"ru": "Теперь после часа без приложения карточка коротко говорит, что изменилось.", "en": "Now after more than an hour away a card sums up what changed."},
+    {"ru": "Теперь в браузере работают окна страниц и загрузки, а страницы из интернета не видят домашнюю сеть Mac.", "en": "Now page dialogs and downloads work in the browser, and pages from the internet can't reach your Mac's home network."},
+    {"ru": "Теперь Face ID нужен снова после минуты в фоне, а в списке приложений терминал закрыт заставкой.", "en": "Now Face ID is asked again after a minute in the background, and the app switcher shows a cover instead of the terminal."},
+    {"ru": "Теперь кнопки легче нажать, а VoiceOver читает состояние вкладок.", "en": "Now buttons are easier to tap, and VoiceOver reads tab states."}
+  ]},
+  {"android": 77, "date": "2026-12-23", "items": [
+    {"ru": "Теперь нижняя панель подсвечивает открытую страницу: «Вкладки», «Проекты» или «Заметки».", "en": "Now the bottom bar highlights the page you are on: Tabs, Projects or Notes."}
+  ]},
+  {"android": 76, "date": "2026-12-23", "items": [
+    {"ru": "Теперь длинная команда видна в карточке запроса. Если она обрезана или ее придержал guard, вместо «Разрешить» стоит «Проверить».", "en": "Now a long command is shown on the request card. One that is cut or held by guard gets Review instead of Allow."},
+    {"ru": "Теперь случайное второе касание не отвечает на следующий запрос.", "en": "Now a quick second tap doesn't answer the next request."},
+    {"ru": "Теперь в уведомлении есть «Отклонить» и «Проверить», а касание открывает именно этот запрос.", "en": "Now notifications have Deny and Review, and a tap opens that very request."},
+    {"ru": "Теперь снимком экрана, файлом или ссылкой можно поделиться с агентом из любого приложения.", "en": "Now you can share a screenshot, a file or a link with an agent from any app."},
+    {"ru": "Теперь есть виджет: какие агенты ждут тебя.", "en": "Now there is a widget: which agents are waiting for you."},
+    {"ru": "Теперь неотправленный запрос не пропадает, когда выходишь из вкладки, и ждет, пока загрузится файл.", "en": "Now an unsent prompt survives leaving the tab and waits for the file that is still uploading."},
+    {"ru": "Теперь после часа без приложения карточка коротко говорит, что изменилось.", "en": "Now after more than an hour away a card sums up what changed."},
+    {"ru": "Теперь лимиты и подзадачи сворачиваются, пока ты пишешь или читаешь выше.", "en": "Now limits and subtasks fold away while you type or read above."},
+    {"ru": "Теперь в браузере работают загрузки и выбор файлов, а страницы из интернета не видят домашнюю сеть Mac.", "en": "Now downloads and file picking work in the browser, and pages from the internet can't reach your Mac's home network."},
+    {"ru": "Теперь отпечаток нужен снова после минуты в фоне, а ссылка для подключения сначала спрашивает.", "en": "Now the fingerprint is asked again after a minute in the background, and a pairing link asks first."},
+    {"ru": "Теперь большие файлы загружаются быстрее. Нужен Agentmeister 1.85 на Mac.", "en": "Now big files upload faster. Needs Agentmeister 1.85 on the Mac."}
+  ]},
+  {"android": 75, "ios": 32, "date": "2026-12-22", "items": [
+    {"ru": "Теперь модель Claude Code и Codex видна рядом с лимитами, и там же ее можно сменить. Нужен Agentmeister 1.84 на Mac.", "en": "Now the model of a Claude Code or Codex tab is shown next to the limits, and you can switch it there. Needs Agentmeister 1.84 on the Mac."},
+    {"ru": "Теперь сообщение из очереди Claude Code можно отправить сразу, не дожидаясь конца хода.", "en": "Now a message queued in Claude Code can be sent right away, without waiting for the turn to end."}
+  ]},
+  {"android": 74, "ios": 31, "date": "2026-12-22", "items": [
+    {"ru": "Теперь вместо бесконечного ожидания видна ошибка, и можно попробовать снова.", "en": "Now you see an error and can try again instead of an endless spinner."},
+    {"ru": "Теперь правка сообщения из очереди не роняет приложение.", "en": "Now editing a queued message doesn't crash the app.", "only": "ios"},
+    {"ru": "Теперь закрепленный запрос не закрывает первые строки терминала.", "en": "Now the pinned prompt doesn't cover the first lines of the terminal."},
+    {"ru": "Теперь другие приложения на телефоне не могут пользоваться proxy встроенного браузера.", "en": "Now other apps on the phone can't use the in-app browser's proxy."},
+    {"ru": "Теперь большие файлы и видео не съедают память приложения.", "en": "Now large files and videos don't run the app out of memory."},
+    {"ru": "Теперь подключенные Mac не пропадают, если хранилище ключей не прочиталось.", "en": "Now your paired Macs aren't lost when the keychain can't be read."},
+    {"ru": "Теперь блокировка закрывает и открытые листы.", "en": "Now the app lock covers open sheets too."},
+    {"ru": "Теперь поворот телефона, смена темы и размера шрифта не сбрасывают черновики, загрузки и браузер.", "en": "Now rotating the phone or changing the theme or font size keeps drafts, uploads and the browser.", "only": "android"},
+    {"ru": "Теперь размер текста следует настройкам телефона.", "en": "Now the text follows the system size."}
+  ]},
+  {"android": 73, "ios": 30, "date": "2026-12-19", "items": [
+    {"ru": "Теперь широкие таблицы в ответах агента показаны карточками.", "en": "Now wide tables in agent answers show as cards."},
+    {"ru": "Теперь прокрутка страницы не закрывает браузер.", "en": "Now scrolling a page doesn't close the browser."},
+    {"ru": "Теперь новой сессии можно дать файлы, выбрать прямой маршрут и перевести первый запрос на английский. Нужен Agentmeister 1.78 на Mac.", "en": "Now a new session can take files, go direct and have its first prompt translated to English. Needs Agentmeister 1.78 on the Mac.", "only": "ios"},
+    {"ru": "Теперь сессию Codex можно продолжить в новой вкладке Claude Code из меню ⋯.", "en": "Now a Codex session can continue in a new Claude Code tab from the ⋯ menu.", "only": "ios"},
+    {"ru": "Теперь на вопросы Codex можно ответить с телефона и открыть файлы из его ответов.", "en": "Now you can answer Codex questions from the phone and preview the files it links.", "only": "ios"}
+  ]},
+  {"android": 72, "date": "2026-12-19", "items": [
+    {"ru": "Теперь фон замирает, пока ты прокручиваешь список.", "en": "Now the background pauses while you scroll a list."}
+  ]},
+  {"android": 71, "date": "2026-12-17", "items": [
+    {"ru": "Теперь «Вкладки», «Проекты» и «Заметки» сменяются сдвигом и не накладываются друг на друга.", "en": "Now Tabs, Projects and Notes slide side by side and don't overlap."}
+  ]},
+  {"android": 70, "date": "2026-12-17", "items": [
+    {"ru": "Теперь новой сессии можно дать файлы, выбрать прямой маршрут и перевести первый запрос на английский. Нужен Agentmeister 1.78 на Mac.", "en": "Now a new session can take files, go direct and have its first prompt translated to English. Needs Agentmeister 1.78 on the Mac."},
+    {"ru": "Теперь сессию Codex можно продолжить в новой вкладке Claude Code из меню ⋯.", "en": "Now a Codex session can continue in a new Claude Code tab from the ⋯ menu."},
+    {"ru": "Теперь на вопросы Codex можно ответить с телефона и открыть файлы из его ответов.", "en": "Now you can answer Codex questions from the phone and preview the files it links."}
+  ]},
+  {"android": 69, "date": "2026-12-17", "items": [
+    {"ru": "Теперь обновление ставится прямо из приложения: Настройки › Приложение › Проверить обновления.", "en": "Now updates install right from the app: Settings › Application › Check for updates."}
+  ]},
+  {"android": 68, "ios": 27, "date": "2026-12-17", "items": [
+    {"ru": "Теперь ответ доходит только до того вопроса, который ты видел. Нужен Agentmeister 1.77 на Mac.", "en": "Now an answer reaches only the question you saw. Needs Agentmeister 1.77 on the Mac."},
+    {"ru": "Теперь большие страницы и загрузки в браузере не копятся в памяти телефона.", "en": "Now big pages and uploads in the browser don't pile up in the phone's memory."}
+  ]},
+  {"android": 67, "ios": 26, "date": "2026-12-17", "items": [
+    {"ru": "Теперь можно подключить несколько Mac и переключаться между ними по имени над вкладками.", "en": "Now you can pair several Macs and switch between them from the name above the tabs."},
+    {"ru": "Теперь уведомление называет свой Mac и открывает его.", "en": "Now a notification names its Mac and opens it."},
+    {"ru": "Теперь новый вывод виден сразу. Нужен Agentmeister 1.68 на Mac.", "en": "Now new output shows at once. Needs Agentmeister 1.68 on the Mac."},
+    {"ru": "Теперь по вкладке и ее истории можно искать: пункт в меню вкладки.", "en": "Now you can search a tab and its history from the tab menu."},
+    {"ru": "Теперь для новой сессии Ori Code можно выбрать любую модель OpenRouter.", "en": "Now a new Ori Code session can take any OpenRouter model."}
+  ]},
+  {"android": 66, "ios": 25, "date": "2026-12-17", "items": [
+    {"ru": "Теперь есть страница «Проекты»: ветка, изменения, бэклог и последние коммиты. Касание файла открывает его дифф.", "en": "Now there is a Projects page: branch, changes, backlog and recent commits. Tap a file to read its diff."},
+    {"ru": "Теперь параллельную задачу можно начать, влить или бросить с телефона.", "en": "Now you can start, merge or drop a parallel task from the phone."},
+    {"ru": "Теперь можно искать по всем перепискам Claude Code и Codex на Mac и продолжать найденную.", "en": "Now you can search every Claude Code and Codex conversation on the Mac and resume the one you find."},
+    {"ru": "Теперь в настройках переключаются режимы Mac и обновляется Agentmeister на нем.", "en": "Now Settings can switch the Mac's modes and update Agentmeister on it."},
+    {"ru": "Теперь адресная строка браузера ищет и в Google.", "en": "Now the browser's address bar also searches Google."},
+    {"ru": "Теперь меню вкладки открывает ее изменения и всю переписку.", "en": "Now the tab menu opens the tab's changes and the full transcript."}
+  ]},
+  {"android": 65, "ios": 24, "date": "2026-12-16", "items": [
+    {"ru": "Теперь в листе новой сессии проект выбирается сверху, а агент, маршрут и первый запрос снизу.", "en": "Now the New session sheet has the project at the top, and the agent, route and first prompt at the bottom."},
+    {"ru": "Теперь сохраненные сессии проекта сворачиваются: коснись его еще раз.", "en": "Now a project's saved sessions fold away: tap it again."}
+  ]},
+  {"android": 64, "ios": 23, "date": "2026-12-15", "items": [
+    {"ru": "Теперь звездочка Claude Code не превращается в зеленый эмодзи.", "en": "Now Claude Code's progress star doesn't turn into a green emoji."},
+    {"ru": "Теперь кнопки оценки и заметок переносятся по строкам, а вопрос над ними виден целиком.", "en": "Now rating and note buttons wrap by rows, and the question above them is shown in full."}
+  ]},
+  {"android": 63, "ios": 22, "date": "2026-12-15", "items": [
+    {"ru": "Теперь фоновую команду или агента можно остановить из подробностей. Нужен Agentmeister 1.69 на Mac.", "en": "Now you can stop a background command or agent from its details. Needs Agentmeister 1.69 on the Mac."},
+    {"ru": "Теперь подробности подзадачи обновляются, пока она идет.", "en": "Now subtask details refresh while the task runs."},
+    {"ru": "Теперь ссылки с названием на экране вкладки открываются касанием через proxy сессии.", "en": "Now named links in the tab screen open with a tap through the session's proxy."}
+  ]},
+  {"android": 62, "ios": 21, "date": "2026-12-15", "items": [
+    {"ru": "Теперь связь с Mac возвращается сразу, как только у телефона появилась или сменилась сеть.", "en": "Now the app reconnects to the Mac as soon as the phone's network returns or changes."},
+    {"ru": "Теперь заметка Claude Code, закрытая на телефоне, считается прочитанной и на Mac. Нужен Agentmeister 1.68.2 на Mac.", "en": "Now a Claude Code note dismissed on the phone is read on the Mac too. Needs Agentmeister 1.68.2 on the Mac."},
+    {"ru": "Теперь видно, когда в вопросе можно выбрать несколько ответов.", "en": "Now you can tell when a question takes several answers."}
+  ]},
+  {"android": 61, "ios": 20, "date": "2026-12-14", "items": [
+    {"ru": "Теперь запросы разрешений Codex приходят на телефон, пока тебя нет у Mac. Нужен Agentmeister 1.65 на Mac.", "en": "Now Codex permission requests come to the phone while you're away from the Mac. Needs Agentmeister 1.65 on the Mac."},
+    {"ru": "Теперь во вкладке Ori Code по «/» открывается список его команд и скиллов.", "en": "Now “/” in an Ori Code tab lists its commands and skills."},
+    {"ru": "Теперь /exit и /quit закрывают вкладку.", "en": "Now /exit and /quit close the tab."}
+  ]},
+  {"android": 60, "ios": 19, "date": "2026-12-14", "items": [
+    {"ru": "Теперь с телефона можно запустить Ori Code, агента OpenRouter. Нужна свежая версия Agentmeister на Mac.", "en": "Now you can start Ori Code, OpenRouter's agent, from the phone. Needs a recent Agentmeister on the Mac."},
+    {"ru": "Теперь на вопросы Ori Code можно ответить кнопками.", "en": "Now you can answer Ori Code's questions with buttons."}
+  ]}
+]
