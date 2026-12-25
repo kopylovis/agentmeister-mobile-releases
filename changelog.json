@@ -1,4 +1,7 @@
 [
+  {"android": 80, "ios": 35, "date": "2026-12-25", "items": [
+    {"ru": "Теперь в листе модели меняется и усилие агента: low, medium, high и дальше, сколько есть у модели. Нужен Agentmeister 1.89 на Mac.", "en": "Now the model sheet also changes the agent's effort: low, medium, high and whatever else the model has. Needs Agentmeister 1.89 on the Mac."}
+  ]},
   {"android": 79, "ios": 34, "date": "2026-12-24", "items": [
     {"ru": "Теперь в приложении есть список изменений всех сборок: Настройки › Приложение › «Что нового».", "en": "Now the app lists the changes of every build: Settings › Application › What's new."}
   ]},
