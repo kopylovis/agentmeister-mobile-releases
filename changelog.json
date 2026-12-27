@@ -1,4 +1,14 @@
 [
+  {"android": 82, "ios": 37, "date": "2026-12-27", "items": [
+    {"ru": "Теперь у вопроса агента и у завершения свои звуки. Выбрать другие можно в Настройках.", "en": "Now an agent's question and a finished turn have sounds of their own. Pick others in Settings."},
+    {"ru": "Теперь завершенную сессию можно продолжить с телефона: кнопка «Продолжить» вместо поля запроса. Нужен Agentmeister 1.91 на Mac.", "en": "Now a finished session can be resumed from the phone: a Resume button in place of the prompt field. Needs Agentmeister 1.91 on the Mac."}
+  ]},
+  {"android": 81, "ios": 36, "date": "2026-12-27", "items": [
+    {"ru": "Теперь вкладки в списке приезжают и уезжают сбоку, а соседние раздвигаются.", "en": "Now tabs slide in and out of the list sideways, and the ones around them move apart."},
+    {"ru": "Теперь при подключении виден путь до Mac по шагам и заглушки вместо пустого списка. Если связь пропала, список остается на месте, но бледнеет.", "en": "Now connecting shows the path to the Mac step by step and placeholders instead of an empty list. If the link drops, the list stays in place and fades."},
+    {"ru": "Теперь при запуске и продолжении сессии вместо пустого экрана видно, что происходит. Шаги появятся со следующей версией Agentmeister на Mac (новее 1.90).", "en": "Now starting or resuming a session shows what is going on instead of an empty screen. The steps need the next Agentmeister on the Mac (newer than 1.90)."},
+    {"ru": "Теперь при перезапуске сессии остается прежний экран с плашкой, а запрос, отправленный во время запуска, уходит, когда агент готов. Тоже со следующей версией на Mac.", "en": "Now a restart keeps the previous screen with a note on top, and a prompt sent during the start goes when the agent is ready. This also needs the next version on the Mac."}
+  ]},
   {"android": 80, "ios": 35, "date": "2026-12-25", "items": [
     {"ru": "Теперь в листе модели меняется и усилие агента: low, medium, high и дальше, сколько есть у модели. Нужен Agentmeister 1.89 на Mac.", "en": "Now the model sheet also changes the agent's effort: low, medium, high and whatever else the model has. Needs Agentmeister 1.89 on the Mac."}
   ]},
