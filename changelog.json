@@ -1,4 +1,7 @@
 [
+  {"android": 83, "ios": 38, "date": "2026-12-27", "items": [
+    {"ru": "Теперь закрытая с телефона вкладка сразу неактивна и помечена «закрывается», пока Mac ее не уберет.", "en": "Now a tab you close from the phone is inactive right away and marked as closing until the Mac removes it."}
+  ]},
   {"android": 82, "ios": 37, "date": "2026-12-27", "items": [
     {"ru": "Теперь у вопроса агента и у завершения свои звуки. Выбрать другие можно в Настройках.", "en": "Now an agent's question and a finished turn have sounds of their own. Pick others in Settings."},
     {"ru": "Теперь завершенную сессию можно продолжить с телефона: кнопка «Продолжить» вместо поля запроса. Нужен Agentmeister 1.91 на Mac.", "en": "Now a finished session can be resumed from the phone: a Resume button in place of the prompt field. Needs Agentmeister 1.91 on the Mac."}
