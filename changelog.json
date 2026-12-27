@@ -1,4 +1,9 @@
 [
+  {"android": 87, "ios": 41, "date": "2026-12-27", "items": [
+    {"ru": "Теперь у каждого Mac своя страница вкладок и проектов, а над ней ряд табов со всеми Mac. Прежний список и новый вид «Обзор», где каждый Mac карточкой, выбираются в Настройках, в разделе «Вкладки нескольких Mac».", "en": "Now every Mac has a page of its own for tabs and projects, with a row of all your Macs above it. The previous list and a new Overview with a card for every Mac are in Settings, under Tabs of several Macs."},
+    {"ru": "Теперь запрос с другого Mac виден в окне над табами, и ответить можно прямо в нем. На табе Mac стоит число агентов, которые ждут ответа.", "en": "Now a request from another Mac shows in a window above the row, and you can answer it right there. A Mac's tab shows how many agents are waiting."},
+    {"ru": "Теперь на странице Mac, который не на связи, виден весь путь до него и место обрыва.", "en": "Now the page of a Mac that is offline shows the whole path to it and where it breaks."}
+  ]},
   {"android": 86, "date": "2026-12-27", "items": [
     {"ru": "Теперь вокруг вкладки не мелькает серая рамка, когда ее поднимаешь и отпускаешь.", "en": "Now there is no gray frame flashing around a tab when you pick it up and drop it."}
   ]},
