@@ -1,10 +1,13 @@
 [
+  {"android": 86, "date": "2026-12-27", "items": [
+    {"ru": "Теперь вокруг вкладки не мелькает серая рамка, когда ее поднимаешь и отпускаешь.", "en": "Now there is no gray frame flashing around a tab when you pick it up and drop it."}
+  ]},
   {"android": 85, "ios": 40, "date": "2026-12-27", "items": [
     {"ru": "Теперь вкладки всех подключенных Mac в одном списке: у каждого Mac свой раздел, а те, кто ждет ответа, наверху. Раздел сворачивается касанием, порядок Mac меняется в их списке перетаскиванием.", "en": "Now the tabs of all your paired Macs are in one list: every Mac has a section, and whoever waits for an answer is on top. A tap folds a section, and you drag Macs in their list to reorder them."},
     {"ru": "Теперь если один Mac пропал, его раздел сжимается в строку с кнопкой «Повторить», а остальные работают дальше.", "en": "Now when one Mac goes offline, its section shrinks to a line with a Retry button and the others keep working."},
     {"ru": "Теперь Mac для новой сессии и для поиска выбирают прямо там, а проекты и заметки приходят со всех Mac.", "en": "Now you pick the Mac for a new session or a search right there, and projects and notes come from every Mac."},
     {"ru": "Теперь вкладки можно менять местами: зажми строку и потяни. Нужен Agentmeister 1.93 на Mac.", "en": "Now you can reorder tabs: hold a row and drag it. Needs Agentmeister 1.93 on the Mac."},
-    {"ru": "Теперь, если связи нет, видно, на каком отрезке пути до Mac обрыв, и рядом есть кнопка «Повторить».", "en": "Now when there is no connection, you see where the path to the Mac breaks, with a Retry button next to it."},
+    {"ru": "Теперь без связи видно, на каком отрезке пути до Mac обрыв, и рядом есть кнопка «Повторить».", "en": "Now when there is no connection, you see where the path to the Mac breaks, with a Retry button next to it."},
     {"ru": "Теперь «Назад» закрывает браузер, если он открылся по ссылке. Черновик виден в списке сразу, а очередь запросов не пустеет, когда возвращаешься во вкладку.", "en": "Now Back closes the browser when a link opened it. A draft shows in the list right away, and the queue of prompts is not empty when you return to a tab."}
   ]},
   {"android": 84, "ios": 39, "date": "2026-12-27", "items": [
