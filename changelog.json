@@ -1,4 +1,8 @@
 [
+  {"android": 88, "ios": 42, "date": "2026-12-28", "items": [
+    {"ru": "Теперь текст вкладки не прыгает, пока агент выполняет команду: перенос строки больше не меняется вместе с мигающей точкой.", "en": "Now the text of a tab does not jump while an agent runs a command: the line wrap no longer changes with the blinking dot."},
+    {"ru": "Теперь продолжение длинной строки кода сдвинуто вправо, и его не спутать со следующей строкой.", "en": "Now a long line of code continues further to the right, so you can tell it from the next line."}
+  ]},
   {"android": 87, "ios": 41, "date": "2026-12-27", "items": [
     {"ru": "Теперь у каждого Mac своя страница вкладок и проектов, а над ней ряд табов со всеми Mac. Прежний список и новый вид «Обзор», где каждый Mac карточкой, выбираются в Настройках, в разделе «Вкладки нескольких Mac».", "en": "Now every Mac has a page of its own for tabs and projects, with a row of all your Macs above it. The previous list and a new Overview with a card for every Mac are in Settings, under Tabs of several Macs."},
     {"ru": "Теперь запрос с другого Mac виден в окне над табами, и ответить можно прямо в нем. На табе Mac стоит число агентов, которые ждут ответа.", "en": "Now a request from another Mac shows in a window above the row, and you can answer it right there. A Mac's tab shows how many agents are waiting."},
