@@ -1,4 +1,7 @@
 [
+  {"android": 90, "date": "2026-12-29", "items": [
+    {"ru": "Теперь при нажатии строка в карточке подсвечивается целиком, от края до края, и подсветка повторяет скругление карточки.", "en": "Now a row in a card lights up in full when you press it, edge to edge, and the highlight follows the card's rounded corners."}
+  ]},
   {"android": 89, "ios": 43, "date": "2026-12-29", "items": [
     {"ru": "Теперь вкладку Claude Code можно переименовать, в ее меню. Название сменится и на Mac. Нужен Agentmeister 1.94 на Mac.", "en": "Now you can rename a Claude Code tab in its menu. The title changes on the Mac too. Needs Agentmeister 1.94 on the Mac."}
   ]},
