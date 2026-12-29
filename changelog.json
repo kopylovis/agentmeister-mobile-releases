@@ -1,4 +1,12 @@
 [
+  {"ios": 44, "date": "2026-12-29", "items": [
+    {"ru": "Теперь вкладки и список Mac можно переставить: зажми строку и тяни. В сборке 43 зажатие не срабатывало.", "en": "Now you can reorder tabs and the list of Macs: hold a row and drag it. In build 43 holding did nothing."},
+    {"ru": "Теперь запрос, отправленный во время загрузки файла, дожидается файла и уходит вместе с ним. На кнопке видны проценты, второе нажатие отменяет отправку.", "en": "Now a prompt sent while a file is uploading waits for it and goes with the file. The button shows the progress, a second tap cancels."},
+    {"ru": "Теперь случайное второе касание не ответит на следующий запрос: полсекунды после смены он касаний не принимает.", "en": "Now an accidental second tap does not answer the next request: it ignores touches for half a second after it appears."},
+    {"ru": "Теперь лимиты и подзадачи уступают место тексту вкладки, пока набираешь или читаешь выше, и возвращаются внизу.", "en": "Now limits and subtasks make room for the text of a tab while you type or read above, and come back at the end."},
+    {"ru": "Теперь тему можно выбрать в Настройках, в разделе «Оформление»: системная, светлая или темная.", "en": "Now you can choose the theme in Settings, under Appearance: System, Light or Dark."},
+    {"ru": "Теперь ссылка из QR на Mac открывает приложение и спрашивает, подключать ли этот Mac.", "en": "Now the link from the QR on the Mac opens the app, which asks whether to pair with that Mac."}
+  ]},
   {"android": 90, "date": "2026-12-29", "items": [
     {"ru": "Теперь при нажатии строка в карточке подсвечивается целиком, от края до края, и подсветка повторяет скругление карточки.", "en": "Now a row in a card lights up in full when you press it, edge to edge, and the highlight follows the card's rounded corners."}
   ]},
