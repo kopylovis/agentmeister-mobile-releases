@@ -1,4 +1,7 @@
 [
+  {"android": 89, "ios": 43, "date": "2026-12-29", "items": [
+    {"ru": "Теперь вкладку Claude Code можно переименовать, в ее меню. Название сменится и на Mac. Нужен Agentmeister 1.94 на Mac.", "en": "Now you can rename a Claude Code tab in its menu. The title changes on the Mac too. Needs Agentmeister 1.94 on the Mac."}
+  ]},
   {"android": 88, "ios": 42, "date": "2026-12-28", "items": [
     {"ru": "Теперь текст вкладки не прыгает, пока агент выполняет команду: перенос строки больше не меняется вместе с мигающей точкой.", "en": "Now the text of a tab does not jump while an agent runs a command: the line wrap no longer changes with the blinking dot."},
     {"ru": "Теперь продолжение длинной строки кода сдвинуто вправо, и его не спутать со следующей строкой.", "en": "Now a long line of code continues further to the right, so you can tell it from the next line."}
