@@ -1,4 +1,7 @@
 [
+  {"android": 92, "date": "2026-12-30", "items": [
+    {"ru": "Теперь диктовка не обрывается сразу после нажатия на микрофон. Если распознавание все же прервется, в сообщении будет номер ошибки.", "en": "Now dictation doesn't stop right after you tap the microphone. If speech recognition still stops, the message has the error number."}
+  ]},
   {"android": 91, "ios": 45, "date": "2026-12-30", "items": [
     {"ru": "Теперь рядом с именем Mac виден его заряд, а в списке Mac еще CPU, RAM и SSD в процентах. Что пора проверить, становится желтым или красным. Нужен Agentmeister 1.95 на Mac.", "en": "Now the Mac's battery is next to its name, and the list of Macs also has CPU, RAM and SSD in percent. What needs a look turns yellow or red. Needs Agentmeister 1.95 on the Mac."},
     {"ru": "Теперь запрос можно надиктовать: пока поле пустое, на месте кнопки отправки микрофон. Слова попадают в поле, отправляешь их сам.", "en": "Now you can dictate a prompt: while the field is empty, the send button is a microphone. The words go to the field, and you send them yourself."},
