@@ -1,4 +1,11 @@
 [
+  {"android": 91, "ios": 45, "date": "2026-12-30", "items": [
+    {"ru": "Теперь рядом с именем Mac виден его заряд, а в списке Mac еще CPU, RAM и SSD в процентах. Что пора проверить, становится желтым или красным. Нужен Agentmeister 1.95 на Mac.", "en": "Now the Mac's battery is next to its name, and the list of Macs also has CPU, RAM and SSD in percent. What needs a look turns yellow or red. Needs Agentmeister 1.95 on the Mac."},
+    {"ru": "Теперь запрос можно надиктовать: пока поле пустое, на месте кнопки отправки микрофон. Слова попадают в поле, отправляешь их сам.", "en": "Now you can dictate a prompt: while the field is empty, the send button is a microphone. The words go to the field, and you send them yourself."},
+    {"ru": "Теперь к запросу можно приложить фото прямо с камеры, через скрепку.", "en": "Now you can attach a photo straight from the camera, with the paperclip."},
+    {"ru": "Теперь в списке вкладок браузера есть «Закрыть все».", "en": "Now the list of browser tabs has Close all."},
+    {"ru": "Теперь после ответа на запрос разрешения во вкладке не остается пустого места, и текст прокручивается как обычно.", "en": "Now a tab has no blank space after you answer a permission request, and its text scrolls as usual."}
+  ]},
   {"ios": 44, "date": "2026-12-29", "items": [
     {"ru": "Теперь вкладки и список Mac можно переставить: зажми строку и тяни. В сборке 43 зажатие не срабатывало.", "en": "Now you can reorder tabs and the list of Macs: hold a row and drag it. In build 43 holding did nothing."},
     {"ru": "Теперь запрос, отправленный во время загрузки файла, дожидается файла и уходит вместе с ним. На кнопке видны проценты, второе нажатие отменяет отправку.", "en": "Now a prompt sent while a file is uploading waits for it and goes with the file. The button shows the progress, a second tap cancels."},
