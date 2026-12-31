@@ -1,4 +1,8 @@
 [
+  {"ios": 50, "date": "2026-12-31", "items": [
+    {"ru": "Теперь подключение к Mac сразу после запуска не начинается заново из-за мелких изменений сети.", "en": "Now connecting to the Mac right after launch doesn't start over because of small network changes."},
+    {"ru": "Теперь приложение продолжает подключаться само, если Mac или ретранслятор закрыл связь или не ответил.", "en": "Now the app keeps trying to connect on its own when the Mac or the relay closes the connection or doesn't answer."}
+  ]},
   {"ios": 49, "date": "2026-12-31", "items": [
     {"ru": "Теперь экран замка такой же, как на Android: логотип, крупная кнопка Face ID и отдельная кнопка, чтобы сразу ввести код iPhone.", "en": "Now the lock screen looks like the one on Android: the logo, a large Face ID button and a separate button to enter the iPhone passcode right away."}
   ]},
