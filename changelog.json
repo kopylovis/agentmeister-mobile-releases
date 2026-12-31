@@ -1,4 +1,12 @@
 [
+  {"android": 97, "date": "2026-12-31", "items": [
+    {"ru": "Теперь в браузере скачиваются и файлы, которые страница собирает сама: экспорт, сгенерированные документы.", "en": "Now the browser also downloads files that a page makes itself, such as exports and generated documents."},
+    {"ru": "Теперь скачанный файл сохраняет свое расширение, даже если сайт не назвал его тип.", "en": "Now a downloaded file keeps its extension even when the site doesn't say what type it is."},
+    {"ru": "Теперь сайты в браузере не видят имени приложения.", "en": "Now sites in the browser don't see the name of the app."}
+  ]},
+  {"android": 96, "ios": 48, "date": "2026-12-31", "items": [
+    {"ru": "Теперь страницу в браузере можно потянуть вниз, чтобы обновить.", "en": "Now you can pull a page in the browser down to reload it."}
+  ]},
   {"android": 95, "ios": 47, "date": "2026-12-31", "items": [
     {"ru": "Теперь браузер можно свернуть: он остается плашкой под полем запроса и под списком вкладок, а страница не теряется.", "en": "Now you can minimize the browser: it stays as a bar under the prompt and under the list of tabs, and the page is kept."},
     {"ru": "Теперь в шапке браузера заголовок страницы, под ним домен и страна выхода.", "en": "Now the browser header shows the title of the page, with its domain and exit country below."},
