@@ -1,4 +1,8 @@
 [
+  {"android": 98, "date": "2026-12-31", "items": [
+    {"ru": "Теперь у скачанного в браузере файла есть кнопка с папкой: она открывает «Загрузки».", "en": "Now a file downloaded in the browser has a folder button that opens Downloads."},
+    {"ru": "Теперь нажатие на файл, который нечем открыть, показывает его в «Загрузках».", "en": "Now tapping a file that no app can open shows it in Downloads."}
+  ]},
   {"android": 97, "date": "2026-12-31", "items": [
     {"ru": "Теперь в браузере скачиваются и файлы, которые страница собирает сама: экспорт, сгенерированные документы.", "en": "Now the browser also downloads files that a page makes itself, such as exports and generated documents."},
     {"ru": "Теперь скачанный файл сохраняет свое расширение, даже если сайт не назвал его тип.", "en": "Now a downloaded file keeps its extension even when the site doesn't say what type it is."},
