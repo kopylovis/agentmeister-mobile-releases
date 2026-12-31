@@ -1,4 +1,22 @@
 [
+  {"android": 95, "ios": 47, "date": "2026-12-31", "items": [
+    {"ru": "Теперь браузер можно свернуть: он остается плашкой под полем запроса и под списком вкладок, а страница не теряется.", "en": "Now you can minimize the browser: it stays as a bar under the prompt and under the list of tabs, and the page is kept."},
+    {"ru": "Теперь в шапке браузера заголовок страницы, под ним домен и страна выхода.", "en": "Now the browser header shows the title of the page, with its domain and exit country below."},
+    {"ru": "Теперь вкладки браузера идут от новых к старым, у каждой превью, домен и время. Закрытые можно вернуть в течение 6 секунд.", "en": "Now browser tabs go from new to old, each with a preview, domain and time. Closed tabs can be restored for 6 seconds."},
+    {"ru": "Теперь запись начинается сразу, если провести по микрофону вверх: ждать не нужно, а короткий взмах ее закрепляет.", "en": "Now swiping up on the microphone starts recording at once, with no need to hold it first, and a short flick locks the recording."},
+    {"ru": "Теперь длинный промт в ленте не рвется на две части, если перенос пришелся на край окна Mac.", "en": "Now a long prompt in the feed no longer splits in two when it wraps at the edge of the Mac window."}
+  ]},
+  {"android": 94, "ios": 46, "date": "2026-12-31", "items": [
+    {"ru": "Теперь микрофон держат, пока говорят: вверх закрепляет, и палец можно убрать, влево отменяет. Речь распознает сам телефон: модель на 39 МБ скачивается один раз по Wi-Fi, дальше сеть не нужна.", "en": "Now hold the microphone to dictate, slide up to let go of it, or slide left to cancel. Speech is recognized on the phone: a 39 MB model is downloaded once over Wi-Fi, then no connection is needed.", "only": "ios"},
+    {"ru": "Теперь при отключении Mac телефон пропадает и из его списка устройств. Если Mac не в сети или старый, приложение скажет, что телефон надо отозвать на нем.", "en": "Now disconnecting a Mac also removes the phone from the Mac's list of devices. If the Mac is offline or older, the app says to revoke the phone there.", "only": "ios"},
+    {"ru": "Теперь кнопка языка в диктовке меняет язык с первого нажатия, даже если приложение уже выбрало другой язык само.", "en": "Now the language button in dictation switches the language on the first tap, even if the app has already picked another language by itself.", "only": "android"},
+    {"ru": "Теперь у приложения свой набор иконок, одинаковый на Android и iPhone.", "en": "Now the app has its own set of icons, the same on Android and iPhone."},
+    {"ru": "Теперь диктовка вырастает прямо из поля ввода, а слова всплывают над ним. Закрепленную запись можно поставить на паузу или сразу отправить.", "en": "Now dictation grows right out of the input field and the words appear above it. A locked recording can be paused or sent at once."}
+  ]},
+  {"android": 93, "date": "2026-12-30", "items": [
+    {"ru": "Теперь микрофон держат, пока говорят: вверх закрепляет, и палец можно убрать, влево отменяет. Речь распознает сам телефон: модель на 39 МБ скачивается один раз по Wi-Fi, дальше сеть не нужна.", "en": "Now hold the microphone to dictate, slide up to let go of it, or slide left to cancel. Speech is recognized on the phone: a 39 MB model is downloaded once over Wi-Fi, then no connection is needed."},
+    {"ru": "Теперь при отключении Mac телефон пропадает и из его списка устройств. Если Mac не в сети или старый, приложение скажет, что телефон надо отозвать на нем.", "en": "Now disconnecting a Mac also removes the phone from the Mac's list of devices. If the Mac is offline or older, the app says to revoke the phone there."}
+  ]},
   {"android": 92, "date": "2026-12-30", "items": [
     {"ru": "Теперь диктовка не обрывается сразу после нажатия на микрофон. Если распознавание все же прервется, в сообщении будет номер ошибки.", "en": "Now dictation doesn't stop right after you tap the microphone. If speech recognition still stops, the message has the error number."}
   ]},
