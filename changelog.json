@@ -1,4 +1,18 @@
 [
+  {"android": 100, "date": "2026-12-31", "items": [
+    {"ru": "Теперь браузер открывается кнопкой вверху главного экрана, а свернутый она разворачивает.", "en": "Now a button at the top of the main screen opens the browser and brings back a minimized one."}
+  ]},
+  {"android": 99, "date": "2026-12-31", "items": [
+    {"ru": "Теперь плашка свернутого браузера одна на все экраны: она стоит на месте, пока экраны сменяются, и видна в проектах, настройках и поиске.", "en": "Now the minimized browser bar is shared by all screens: it stays in place while they change and is also there in projects, settings and search."},
+    {"ru": "Теперь эта плашка полупрозрачная, как нижняя панель: список прокручивается под ней.", "en": "Now this bar is translucent like the tab bar, and lists scroll under it."},
+    {"ru": "Теперь приложение продолжает подключаться само, если Mac или ретранслятор не ответил.", "en": "Now the app keeps trying to connect on its own when the Mac or the relay doesn't answer."}
+  ]},
+  {"ios": 51, "date": "2026-12-31", "items": [
+    {"ru": "Теперь браузер открывается кнопкой вверху главного экрана, а свернутый она разворачивает.", "en": "Now a button at the top of the main screen opens the browser and brings back a minimized one."},
+    {"ru": "Теперь кнопки вверху главного экрана стоят отдельными кругами.", "en": "Now the buttons at the top of the main screen are separate circles."},
+    {"ru": "Теперь плашка свернутого браузера одна на все экраны: она стоит на месте, пока экраны сменяются, и видна в проектах, настройках и поиске.", "en": "Now the minimized browser bar is shared by all screens: it stays in place while they change and is also there in projects, settings and search."},
+    {"ru": "Теперь списки в проектах, настройках и поиске прокручиваются под ней.", "en": "Now lists in projects, settings and search scroll under it."}
+  ]},
   {"ios": 50, "date": "2026-12-31", "items": [
     {"ru": "Теперь подключение к Mac сразу после запуска не начинается заново из-за мелких изменений сети.", "en": "Now connecting to the Mac right after launch doesn't start over because of small network changes."},
     {"ru": "Теперь приложение продолжает подключаться само, если Mac или ретранслятор закрыл связь или не ответил.", "en": "Now the app keeps trying to connect on its own when the Mac or the relay closes the connection or doesn't answer."}
