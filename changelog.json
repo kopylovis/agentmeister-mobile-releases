@@ -1,4 +1,7 @@
 [
+  {"ios": 49, "date": "2026-12-31", "items": [
+    {"ru": "Теперь экран замка такой же, как на Android: логотип, крупная кнопка Face ID и отдельная кнопка, чтобы сразу ввести код iPhone.", "en": "Now the lock screen looks like the one on Android: the logo, a large Face ID button and a separate button to enter the iPhone passcode right away."}
+  ]},
   {"android": 98, "date": "2026-12-31", "items": [
     {"ru": "Теперь у скачанного в браузере файла есть кнопка с папкой: она открывает «Загрузки».", "en": "Now a file downloaded in the browser has a folder button that opens Downloads."},
     {"ru": "Теперь нажатие на файл, который нечем открыть, показывает его в «Загрузках».", "en": "Now tapping a file that no app can open shows it in Downloads."}
