@@ -12,7 +12,7 @@
   {"android": 106, "date": "2027-01-01", "items": [
     {"ru": "Теперь браузер идет только через выбранную подписку, без каскада: страна не сменится посреди входа на сайт.", "en": "Now the browser goes only through the subscription you choose, without the cascade, so the country can't change in the middle of a sign-in."},
     {"ru": "Теперь кнопка браузера открывает подписку, заданную для него на Mac, а без нее первую. Вкладки и история каскада переходят туда, на сайты нужно войти заново.", "en": "Now the browser button opens the subscription set for the browser on the Mac, or the first one. Tabs and history from the cascade move there; sign in to sites again."},
-    {"ru": "Исправлен рывок листа и его кнопки при переключении на «Браузер» в «Новой».", "en": "Fixed the jump of the sheet and its button when you switch to Browser in New."}
+    {"ru": "Теперь лист и его кнопка в «Новой» не дергаются при переключении на «Браузер».", "en": "Now the New sheet and its button no longer jump when you switch to Browser."}
   ]},
   {"ios": 57, "date": "2027-01-01", "items": [
     {"ru": "Теперь браузер идет только через выбранную подписку, без каскада: страна не сменится посреди входа на сайт.", "en": "Now the browser goes only through the subscription you choose, without the cascade, so the country can't change in the middle of a sign-in."},
