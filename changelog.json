@@ -1,4 +1,15 @@
 [
+  {"android": 105, "ios": 56, "date": "2027-01-01", "items": [
+    {"ru": "Теперь в «Новой» можно выбрать маршрут браузера, а кнопка на главном экране открывает маршрут по умолчанию с Mac.", "en": "Now you can choose the browser's route in New, and the button on the main screen opens the Mac's default route."},
+    {"ru": "Теперь касание маршрута под заголовком страницы переводит браузер на другой, при желании вместе со страницей.", "en": "Now a tap on the route under the page title switches the browser to another one, with the open page if you want."},
+    {"ru": "Теперь у каждого маршрута в браузере свои вкладки, входы и история.", "en": "Now every route in the browser has its own tabs, sign-ins and history."},
+    {"ru": "Теперь кнопка истории в браузере всегда рядом с адресом.", "en": "Now the browser's history button is always next to the address."}
+  ]},
+  {"android": 104, "ios": 55, "date": "2027-01-01", "items": [
+    {"ru": "Теперь кнопка браузера на главном экране и в «Новой» открывает один и тот же браузер с одними и теми же вкладками.", "en": "Now the browser button on the main screen and in New opens the same browser with the same tabs."},
+    {"ru": "Теперь у браузера есть история: она открывается из списка вкладок и со стартовой страницы, записи можно убрать и вернуть.", "en": "Now the browser has a history: open it from the list of tabs or the start page, remove pages and take them back."},
+    {"ru": "Теперь в настройках диктовки есть все языки модели, больше 70: каждый можно скачать и удалить.", "en": "Now the dictation settings have all the languages of the model, more than 70: download or delete any of them."}
+  ]},
   {"android": 103, "ios": 54, "date": "2027-01-01", "items": [
     {"ru": "Теперь между кнопкой предложенного запроса и микрофоном больше места.", "en": "Now there is more space between the suggested prompt button and the microphone."}
   ]},
