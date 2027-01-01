@@ -1,4 +1,14 @@
 [
+  {"android": 107, "date": "2027-01-01", "items": [
+    {"ru": "Теперь у запроса на весь экран ровный фон без цветных пятен, длинный текст читать легче.", "en": "Now the full-screen prompt has a plain background without coloured spots, so long text is easier to read."},
+    {"ru": "Теперь в поле запроса текст не прижат к верху: сверху столько же места, сколько под кнопками.", "en": "Now the text in the prompt field has as much space above it as the buttons have below them."},
+    {"ru": "Теперь скрепка и кнопка рядом с ней стоят ближе друг к другу, а отклик на нажатие скрепки круглый.", "en": "Now the paperclip and the button next to it stand closer together, and the paperclip's ripple is round."}
+  ]},
+  {"ios": 58, "date": "2027-01-01", "items": [
+    {"ru": "Теперь у запроса на весь экран ровный фон без цветных пятен, длинный текст читать легче.", "en": "Now the full-screen prompt has a plain background without coloured spots, so long text is easier to read."},
+    {"ru": "Теперь в поле запроса текст не прижат к верху: сверху столько же места, сколько под кнопками.", "en": "Now the text in the prompt field has as much space above it as the buttons have below them."},
+    {"ru": "Теперь скрепка и кнопка рядом с ней стоят ближе друг к другу.", "en": "Now the paperclip and the button next to it stand closer together."}
+  ]},
   {"android": 106, "date": "2027-01-01", "items": [
     {"ru": "Теперь браузер идет только через выбранную подписку, без каскада: страна не сменится посреди входа на сайт.", "en": "Now the browser goes only through the subscription you choose, without the cascade, so the country can't change in the middle of a sign-in."},
     {"ru": "Теперь кнопка браузера открывает подписку, заданную для него на Mac, а без нее первую. Вкладки и история каскада переходят туда, на сайты нужно войти заново.", "en": "Now the browser button opens the subscription set for the browser on the Mac, or the first one. Tabs and history from the cascade move there; sign in to sites again."},
