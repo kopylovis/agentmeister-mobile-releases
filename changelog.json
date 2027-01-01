@@ -1,4 +1,8 @@
 [
+  {"android": 108, "ios": 59, "date": "2027-01-01", "items": [
+    {"ru": "Теперь браузер не уходит в другую страну, когда Mac закрыл его подписку: он пишет, что она закрыта, а другой маршрут выбираешь сам. Нужен Agentmeister 1.98 на Mac.", "en": "Now the browser doesn't move to another country when the Mac has closed its subscription: it says so, and you choose another route yourself. Needs Agentmeister 1.98 on the Mac."},
+    {"ru": "Теперь закрытая подписка видна в списке маршрутов с пометкой, а открытые страницы остаются на месте, если перейти на нее не вышло.", "en": "Now a closed subscription is marked in the list of routes, and your open pages stay where they are if you can't switch to it."}
+  ]},
   {"android": 107, "date": "2027-01-01", "items": [
     {"ru": "Теперь у запроса на весь экран ровный фон без цветных пятен, длинный текст читать легче.", "en": "Now the full-screen prompt has a plain background without coloured spots, so long text is easier to read."},
     {"ru": "Теперь в поле запроса текст не прижат к верху: сверху столько же места, сколько под кнопками.", "en": "Now the text in the prompt field has as much space above it as the buttons have below them."},
