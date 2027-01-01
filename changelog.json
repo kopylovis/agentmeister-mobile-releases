@@ -1,4 +1,15 @@
 [
+  {"android": 103, "ios": 54, "date": "2027-01-01", "items": [
+    {"ru": "Теперь между кнопкой предложенного запроса и микрофоном больше места.", "en": "Now there is more space between the suggested prompt button and the microphone."}
+  ]},
+  {"android": 102, "ios": 53, "date": "2027-01-01", "items": [
+    {"ru": "Теперь фото перед отправкой можно обрезать, повернуть и пометить пером, маркером, рамкой, овалом или стрелкой, а видео обрезать по времени: нажми на вложение.", "en": "Now you can crop, rotate and mark up a photo before sending it, with a pen, marker, box, oval or arrow, and trim a video: tap the attachment."},
+    {"ru": "Теперь кнопки поля ввода стоят под текстом, а само поле растет плавно, когда добавляешь строки.", "en": "Now the prompt's buttons sit under the text, and the field grows smoothly as you add lines."},
+    {"ru": "Теперь с третьей строки поле можно развернуть в редактор на весь экран, с отменой и повтором.", "en": "Now from the third line you can expand the prompt into a full screen editor with undo and redo."},
+    {"ru": "Теперь предложенный агентом запрос ставится в поле кнопкой справа от текста, и пока агент работает тоже.", "en": "Now a button to the right of the text takes the agent's suggested prompt, also while the agent works."},
+    {"ru": "Теперь прошлые запросы открываются своей кнопкой рядом со скрепкой, а их список можно закрыть.", "en": "Now past prompts have their own button next to the paperclip, and their list has a close button."},
+    {"ru": "Теперь язык диктовки можно выбрать в настройках или прямо во время записи: один язык или автоматическое определение.", "en": "Now you can choose the dictation language in settings or while recording: one language or auto-detect."}
+  ]},
   {"android": 101, "date": "2027-01-01", "items": [
     {"ru": "Теперь диктовать можно и пока агент работает: микрофон остается на своем месте, а «Стоп» стоит слева от него.", "en": "Now you can dictate while the agent works: the microphone stays in its place and Stop is to the left of it."},
     {"ru": "Теперь прошлые запросы, пока агент работает, открываются из меню скрепки.", "en": "Now past prompts open from the paperclip menu while the agent works."},
