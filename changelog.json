@@ -1,4 +1,14 @@
 [
+  {"android": 101, "date": "2027-01-01", "items": [
+    {"ru": "Теперь диктовать можно и пока агент работает: микрофон остается на своем месте, а «Стоп» стоит слева от него.", "en": "Now you can dictate while the agent works: the microphone stays in its place and Stop is to the left of it."},
+    {"ru": "Теперь прошлые запросы, пока агент работает, открываются из меню скрепки.", "en": "Now past prompts open from the paperclip menu while the agent works."},
+    {"ru": "Теперь поле ввода открывается нажатием на любую строку подсказки агента, а не только на первую.", "en": "Now tapping any line of the agent's suggestion opens the prompt field, not just the first one."}
+  ]},
+  {"ios": 52, "date": "2027-01-01", "items": [
+    {"ru": "Теперь диктовать можно и пока агент работает: микрофон остается на своем месте, а «Стоп» стоит слева от него.", "en": "Now you can dictate while the agent works: the microphone stays in its place and Stop is to the left of it."},
+    {"ru": "Теперь прошлые запросы, пока агент работает, открываются из меню скрепки.", "en": "Now past prompts open from the paperclip menu while the agent works."},
+    {"ru": "Теперь кнопки в поле ввода сменяют друг друга плавно.", "en": "Now the buttons in the prompt field change smoothly."}
+  ]},
   {"android": 100, "date": "2026-12-31", "items": [
     {"ru": "Теперь браузер открывается кнопкой вверху главного экрана, а свернутый она разворачивает.", "en": "Now a button at the top of the main screen opens the browser and brings back a minimized one."}
   ]},
