@@ -1,4 +1,11 @@
 [
+  {"android": 110, "date": "2027-01-02", "items": [
+    {"ru": "Теперь кольцо подзадач вокруг точки пульсирует плавно, без скачков, как на Mac.", "en": "Now the subtask ring around the dot pulses smoothly, without jumps, like on the Mac."}
+  ]},
+  {"android": 109, "ios": 60, "date": "2027-01-02", "items": [
+    {"ru": "Теперь во вкладке Codex над полем нет постоянного ряда y, n и цифр: кнопки с вариантами появляются, только когда Codex задал вопрос.", "en": "Now a Codex tab has no permanent row of y, n and digits over the field: buttons with the options appear only when Codex asks a question."},
+    {"ru": "Теперь у вкладки Codex есть точка статуса, а о вопросе и конце хода приходит push. Нужен Agentmeister 1.99 на Mac.", "en": "Now a Codex tab has a status dot, and a push comes when it asks a question or finishes its turn. Needs Agentmeister 1.99 on the Mac."}
+  ]},
   {"android": 108, "ios": 59, "date": "2027-01-01", "items": [
     {"ru": "Теперь браузер не уходит в другую страну, когда Mac закрыл его подписку: он пишет, что она закрыта, а другой маршрут выбираешь сам. Нужен Agentmeister 1.98 на Mac.", "en": "Now the browser doesn't move to another country when the Mac has closed its subscription: it says so, and you choose another route yourself. Needs Agentmeister 1.98 on the Mac."},
     {"ru": "Теперь закрытая подписка видна в списке маршрутов с пометкой, а открытые страницы остаются на месте, если перейти на нее не вышло.", "en": "Now a closed subscription is marked in the list of routes, and your open pages stay where they are if you can't switch to it."}
